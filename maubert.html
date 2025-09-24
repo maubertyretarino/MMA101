@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flood Control Project</title>
+  <link rel="stylesheet" href="maubert.css"> 
+</head>
+
+<body>
+  <!-- Heading on top -->
+  <h3 class="glow-title">Magic Styles</h3>  
+
+  <div class="container">
+    <div class="box">
+      <span></span>
+      <div class="content">
+        <h2>Image</h2>
+        <iframe 
+          src="https://drive.google.com/file/d/1D91dM3J4PVr02mu0hiivff13vSpahfDK/preview" 
+          width="200" height="100" allow="autoplay">
+        </iframe>
+        <p>Holy Cross.</p>
+        <button class="glow-on-hover" type="button" onclick="window.location.href='hehe.html'"> Pick Me</button>
+      </div>
+    </div>
+
+    <div class="box">
+      <span></span>
+      <div class="content">
+        <h2>Powerpoint</h2>
+        <iframe src="https://docs.google.com/presentation/d/1UCKhWv_6vVJXj5EJEmOg_3ZgaLeFsYAH/preview" 
+          width="200" height="100" allow="autoplay">
+        </iframe>
+        <p>Holy Cross</p>
+        <button class="glow-on-hover" type="button">Read more</button>
+      </div>
+    </div>
+
+    <div class="box">
+      <span></span>
+      <div class="content">
+        <h2>Video</h2>
+        <iframe src="https://drive.google.com/file/d/1o3NrBQLBZ9nFZtulbM1QvzNjbltp6ARj/preview" 
+          width="200" height="100" allow="autoplay">
+        </iframe>
+        <p>Holy Cross.</p>
+        <button class="glow-on-hover" type="button">Read more</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Particles background -->
+  <div class="particles"></div>
+
+<script>
+  const particlesContainer = document.querySelector('.particles');
+
+  // generate 50 particles
+  for (let i = 0; i < 50; i++) {
+    const particle = document.createElement('div');
+    particle.classList.add('particle');
+
+    // random left position (0–100%)
+    particle.style.left = `${Math.random() * 100}%`;
+
+    // random size (3–8px)
+    const size = Math.random() * 5 + 3;
+    particle.style.width = `${size}px`;
+    particle.style.height = `${size}px`;
+
+    // random animation delay (0–8s)
+    particle.style.animationDelay = `${Math.random() * 8}s`;
+
+    // random animation duration (5–10s, different speeds)
+    particle.style.animationDuration = `${Math.random() * 5 + 5}s`;
+
+    particlesContainer.appendChild(particle);
+  }
+</script>
+</body>
+</html>
